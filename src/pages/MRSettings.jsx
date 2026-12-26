@@ -75,7 +75,7 @@ export default function MRSettings({ data, refresh, notify }) {
   return (
     <div className="page-stack catalog-manager">
       <PageHeader eyebrow="MR · Prices / Setup" title="Catalog Manager" description="Edit safe metadata while item IDs, stock, and historical references stay untouched." action={<Button onClick={() => setAddOpen(true)}><Plus size={17} />Add MR item</Button>} />
-      <Card className="settings-card"><SectionHeading title="MR item catalog" description="Archive hides an item from new operations. It never deletes history or resets quantity." action={<SearchInput value={search} onChange={setSearch} placeholder="Search 73-item catalog…" />} />
+      <Card className="settings-card"><SectionHeading title="MR item catalog" description="Archive hides an item from new operations. It never deletes history or resets quantity." action={<SearchInput value={search} onChange={setSearch} placeholder="Search MR catalog…" />} />
         {filtered.length ? <div className="catalog-list">{filtered.map((item) => {
           const draft = drafts[item.id]; if (!draft) return null
           const update = (key, value) => setDrafts((current) => ({ ...current, [item.id]: { ...current[item.id], [key]: value } }))

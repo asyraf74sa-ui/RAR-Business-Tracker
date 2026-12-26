@@ -183,7 +183,7 @@ export default function RecordSale({ data, refresh, notify, onNavigate }) {
             <h2>Sale summary</h2>
             <div className="summary-lines"><span>Net received <strong>{formatMoney(form.net_credit, form.currency)}</strong></span><span>Platform fee <strong>{formatMoney(form.platform_fee, form.currency)}</strong></span><span className="summary-lines__total">Gross sale <strong>{formatMoney(gross, form.currency)}</strong></span></div>
             <div className="summary-bundle"><span><ShoppingBag size={16} />{lines.length} bundle {lines.length === 1 ? 'line' : 'lines'}</span><strong>{formatQuantity(lines.reduce((sum, line) => sum + toNumber(line.quantity), 0))} total units</strong></div>
-            <div className="accounting-note"><AlertTriangle size={17} /><p>Saving calls <code>rar_record_sale</code> once. Do not refresh while it is processing.</p></div>
+            <div className="accounting-note"><AlertTriangle size={17} /><p>Saving records the sale and deducts this bundle from RAR stock. Wait for confirmation before leaving.</p></div>
             <Button type="submit" loading={submitting} className="sale-submit">Record sale & deduct stock</Button>
           </Card>
         </aside>

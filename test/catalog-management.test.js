@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 
-const migration = readFileSync(new URL('../supabase/migrations/20260904153645_phase2_catalog_management.sql', import.meta.url), 'utf8')
+const migration = readFileSync(new URL('../supabase/migrations/20260904153645_phase2_catalog_management.sql', import.meta.url), 'utf8').replace(/\r\n/g, '\n')
 const rarSettings = readFileSync(new URL('../src/pages/Settings.jsx', import.meta.url), 'utf8')
 const mrSettings = readFileSync(new URL('../src/pages/MRSettings.jsx', import.meta.url), 'utf8')
 const shell = readFileSync(new URL('../src/components/Shell.jsx', import.meta.url), 'utf8')
@@ -57,10 +57,10 @@ test('Basketball Tip Jar metadata is preserved without a stock assignment', () =
 })
 
 test('responsive workspace navigation covers mobile widths without horizontal overflow', () => {
-  assert.match(styles, /body \{ overflow-x: hidden; \}/)
+  assert.match(styles, /body\s*\{\s*overflow-x:\s*hidden;\s*\}/)
   assert.match(styles, /@media \(max-width: 900px\)[\s\S]+?\.mobile-workspace-bar/)
   assert.match(styles, /@media \(max-width: 480px\)[\s\S]+?\.workspace-switcher button/)
-  assert.match(styles, /repeat\(auto-fit,minmax\(54px,1fr\)\)/)
+  assert.match(styles, /repeat\(auto-fit,\s*minmax\(54px,\s*1fr\)\)/)
   assert.match(shell, /const switchWorkspace[\s\S]+?scrollToTop\(\)/)
   assert.match(ui, /createPortal\([\s\S]+?document\.body/)
 })

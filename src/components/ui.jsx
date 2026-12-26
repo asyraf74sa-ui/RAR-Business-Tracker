@@ -1,5 +1,6 @@
 import { LoaderCircle, Search, Sparkles, X } from 'lucide-react'
 import { createPortal } from 'react-dom'
+import { useEffect, useId, useRef } from 'react'
 import { formatMoney, formatQuantity } from '../lib/format.js'
 import { CURRENCIES } from '../lib/constants.js'
 
@@ -101,7 +102,7 @@ export function EmptyState({ title, description, icon: Icon = Sparkles, action }
 export function LoadingScreen({ label = 'Loading your business…' }) {
   return (
     <div className="loading-screen" role="status">
-      <div className="brand-mark brand-mark--large">R</div>
+      <img src="/favicon.svg" alt="" width="54" height="54" />
       <LoaderCircle className="spin" size={24} />
       <span>{label}</span>
     </div>
@@ -127,21 +128,36 @@ export function StatusBadge({ children, tone = 'neutral' }) {
   return <span className={`status-badge status-badge--${tone}`}>{children}</span>
 }
 
-export function Dialog({ open, title, description, onClose, children }) {
+export function Dialog({ open, title, description, onClose, children, className = '', closeLabel = 'Close', lang }) {
+  const ref = useRef(null)
+  const id = useId()
+  useEffect(() => {
+    if (!open) return
+    const dialog = ref.current
+    const last = document.activeElement
+    dialog.showModal()
+    dialog.querySelector('[data-focus]')?.focus()
+    return () => {
+      dialog.close()
+      if (last?.isConnected) last.focus({ preventScroll: true })
+    }
+  }, [open])
   if (!open) return null
   return createPortal(
-    <div className="dialog-backdrop" role="presentation" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
-      <section className="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <dialog ref={ref} lang={lang} className={`dialog ${className}`} aria-labelledby={id}
+      onCancel={event => { event.preventDefault(); onClose() }}
+      onClick={event => { if (event.target === event.currentTarget) onClose() }}>
+      <section>
         <div className="dialog__header">
           <div>
-            <h2 id="dialog-title">{title}</h2>
+            <h2 id={id}>{title}</h2>
             {description && <p>{description}</p>}
           </div>
-          <IconButton label="Close" onClick={onClose}><X size={18} /></IconButton>
+          <IconButton type="button" label={closeLabel} onClick={onClose}><X size={18} /></IconButton>
         </div>
         {children}
       </section>
-    </div>,
+    </dialog>,
     document.body,
   )
 }

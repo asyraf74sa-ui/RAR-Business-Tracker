@@ -1,9 +1,13 @@
 # RAR + MR Business Tracker
 
-A private, mobile-first business tracker for **Run A Restaurant (RAR)** and **My Restaurant (MR)**. The permanent dark interface provides three clearly separated workspaces: All Business for financial aggregation, RAR for the established RAR workflows, and MR for independent MR inventory and operations.
+A private, mobile-first business tracker for **Run A Restaurant (RAR)** and **My Restaurant (MR)**. All Business brings the financial reports together. Each game has its own inventory and operations. Appearance offers System, Light, Dark, Lagoon, Orchid and Sand.
+
+Open **MR/RAR Office** or visit [the office directly](https://rar-business-tracker-3mf1.vercel.app/#office) after signing in. The [office guide](docs/office.md) covers meetings, the private English library, account sync, audio and optional AI chat.
 
 ## Included
 
+- Wallet summaries, interactive charts, currency filters and cross-workspace stock search with Ctrl/Cmd + K
+- An illustrated Seremban office with a Malay-speaking virtual team and decisions based on current tracker records
 - Email/password signup, sign-in, persistent sessions, and sign-out with Supabase Auth
 - All Business current, previous-month, lifetime, and continuous monthly financial reporting in `Asia/Kuala_Lumpur`
 - Combined live USD-equivalent Net Wallet Credit with RAR/MR contribution and platform performance, without changing stored currencies
@@ -97,11 +101,10 @@ Cash-basis profit reporting derives acquisition cost from the one non-null cash 
 
 ## Verification
 
-Run the frontend regression suite and production build from the repository root:
+Run the tracker and Gameflip regression suites and the production build from the repository root.
 
 ```bash
-npm test
-npm run build
+npm run check
 ```
 
 Run the Discord/backend regression suite independently:

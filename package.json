@@ -7,13 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test test/dashboard-finance.test.js test/acquisition-finance.test.js test/fx-client.test.js test/fx-endpoint.test.js test/supabase-pagination.test.js test/business-workspaces.test.js test/mr-workspace.test.js test/catalog-management.test.js test/security-hardening.test.js test/expense-ui.test.js",
+    "test": "node --test test/dashboard-finance.test.js test/acquisition-finance.test.js test/fx-client.test.js test/fx-endpoint.test.js test/supabase-pagination.test.js test/business-workspaces.test.js test/mr-workspace.test.js test/catalog-management.test.js test/security-hardening.test.js test/expense-ui.test.js test/office-world.test.js test/office-library.test.js test/office-briefing.test.js test/office-chat.test.js test/insights.test.js test/stocktake-draft.test.js",
     "check": "npm run test && npm run gameflip:test && npm run build",
     "gameflip:inspect": "node tools/gameflip/inspect-listings.js",
     "gameflip:upload": "node tools/gameflip/upload-listings.js",
     "gameflip:test": "node --test tools/gameflip/*.test.js"
   },
   "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "6.0.0",
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/lora": "6.0.0",
     "@supabase/supabase-js": "2.112.4",
     "lucide-react": "1.38.0",
     "react": "19.2.8",
@@ -21,7 +24,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "6.1.1",
-    "vite": "8.2.2"
+    "vite": "8.4.6"
   },
   "engines": {
     "node": ">=22.12.0"

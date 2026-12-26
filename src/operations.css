@@ -1,0 +1,1101 @@
+.page-stack {
+  display: grid;
+  gap: var(--gap);
+  align-content: start;
+}
+.page-stack > *,
+.form-grid > *,
+.bundle-row > *,
+.catalog-fields > *,
+.settings-item > *,
+.filters-grid > *,
+.operations-layout > *,
+.sale-layout > *,
+.expense-form > * {
+  min-width: 0;
+}
+.page-header,
+.section-heading,
+.expense-entry-card__heading,
+.expense-history__heading,
+.stocktake-intro,
+.manual-claim,
+.summary-bundle,
+.summary-lines > span,
+.fee-guide,
+.filters-card__top,
+.history-summary,
+.catalog-list :is(header, footer),
+.family-settings :is(header, footer),
+.switch-row,
+.platform-settings > div,
+.sale-history-card > header,
+.sale-history-card > header > div,
+.selected-item-summary,
+.field__label,
+.checkbox-card,
+.checkbox-card > span,
+.sticky-action-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.page-header {
+  margin: 0 0 9px;
+  flex-wrap: wrap;
+}
+.page-header > div:first-child {
+  flex: 1;
+  min-width: min(100%, 260px);
+}
+.eyebrow {
+  font-size: 0.81rem;
+  margin-bottom: 7px;
+  color: var(--accent);
+  font-weight: 580;
+}
+.page-header__description,
+.section-heading p,
+.expense-entry-card__heading p,
+.expense-history__heading p,
+.stocktake-intro p {
+  max-width: 680px;
+  margin-top: 6px;
+  font-size: 0.88rem;
+}
+.section-heading,
+.expense-entry-card__heading,
+.expense-history__heading,
+.filters-card__top {
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.section-heading > div:first-child,
+.stocktake-intro > div:nth-child(2),
+.expense-entry-card__heading > div {
+  flex: 1;
+  min-width: min(210px, 100%);
+}
+.section-heading > svg,
+.expense-history__heading > svg {
+  color: var(--muted);
+}
+.form-card > .field,
+.form-card > .button,
+.form-card > .form-stack,
+.fee-guide,
+.manual-claim {
+  margin-top: 20px;
+}
+.form-grid,
+.catalog-fields,
+.expense-form,
+.filters-grid,
+.expense-filters,
+.history-filter-card,
+.metrics-grid,
+.currency-strip,
+.catalog-list,
+.family-settings,
+.settings-item__values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+  gap: 16px;
+}
+.form-grid--2,
+.expense-form,
+.settings-item__values,
+.catalog-fields,
+.currency-strip {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.form-section-label,
+.expense-form__wide,
+.expense-form__action {
+  grid-column: 1/-1;
+}
+.form-section-label,
+.summary-bundle span,
+.accounting-note,
+.bundle-row__stock,
+.gem-label,
+.fee-guide > span,
+.switch-row > span,
+.settings-item label > span,
+.mr-currency-icons {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.84rem;
+}
+.form-section-label {
+  font-weight: 580;
+  color: var(--accent);
+  margin-top: 2px;
+}
+:is(.money-input, .input-with-suffix, .platform-settings label) {
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  background: var(--subtle);
+  min-width: 0;
+}
+.money-input span,
+.input-with-suffix span,
+.platform-settings label span {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding-inline: 12px;
+}
+.fee-guide,
+.accounting-note,
+.selected-item-summary,
+.manual-claim,
+.summary-bundle,
+.checkbox-card {
+  background: var(--subtle);
+  padding: 15px;
+  border-radius: 16px;
+  flex-wrap: wrap;
+}
+.fee-guide > span,
+.selected-item-summary > span,
+.checkbox-card > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.selected-item-summary strong {
+  font-size: 0.85rem;
+}
+.fee-guide > span {
+  flex: 1 1 180px;
+}
+.fee-guide small {
+  width: 100%;
+}
+.form-card .form-grid + .field,
+.form-card .form-grid + .fee-guide {
+  margin-top: 18px;
+}
+.sale-layout,
+.operations-layout,
+.purchase-layout,
+.gems-layout,
+.farming-layout,
+.expense-overview {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.8fr) minmax(284px, 1fr);
+  gap: var(--gap);
+}
+.purchase-layout,
+.gems-layout,
+.farming-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.sale-summary,
+.operations-layout__details,
+.expense-total-card {
+  position: sticky;
+  top: 22px;
+}
+.sale-summary > .card,
+.operations-layout__details,
+.expense-total-card {
+  display: grid;
+  gap: 17px;
+}
+.operations-layout__details > .field,
+.operations-layout__details > .button {
+  margin: 0;
+}
+.sale-summary__icon,
+.expense-total-card__icon,
+.expense-entry-card__heading > span,
+.metric__icon,
+.item-icon,
+.stocktake-intro__icon,
+.event-direction,
+.expense-workspace,
+.game-orb,
+.inventory-event__icon,
+.farm-item-icon,
+.platform-chip,
+.gem-orb,
+.activity-table > div > span {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border-radius: 14px;
+  color: var(--accent);
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.sale-summary__icon,
+.expense-total-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 17px;
+}
+.summary-lines > span {
+  padding: 12px 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.summary-lines strong {
+  color: var(--ink);
+  text-align: right;
+}
+.summary-lines__total {
+  border-top: 1px solid var(--line-strong);
+}
+.summary-lines__total strong {
+  font-size: 1.32rem;
+  color: var(--green);
+  letter-spacing: -0.034em;
+}
+.summary-bundle {
+  font-size: 0.87rem;
+}
+.accounting-note {
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  background: none;
+  padding: 2px 0;
+  color: var(--muted);
+}
+.accounting-note p {
+  font-size: 0.8rem;
+}
+.bundle-list,
+.trade-columns {
+  display: grid;
+  gap: 15px;
+}
+.bundle-row {
+  display: grid;
+  gap: 10px;
+  align-items: end;
+  grid-template-columns: 24px minmax(0, 1fr) minmax(82px, 22%) 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.bundle-row__number,
+.remove-line {
+  align-self: end;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.remove-line {
+  grid-column: 4;
+  grid-row: 1;
+  color: var(--red);
+}
+.bundle-row__stock {
+  grid-area: 2 / 2 / 3 / -1;
+  color: var(--muted);
+  margin-left: 1px;
+}
+.bundle-row label,
+.filters-grid label,
+.settings-item label:not(.switch-row) {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.add-line-mobile,
+.sales-cards {
+  display: none;
+}
+.trade-arrow {
+  justify-self: center;
+  border-radius: 50%;
+  padding: 10px;
+  background: var(--subtle);
+}
+.native-mode-tabs,
+.mode-tabs {
+  width: max-content;
+  max-width: 100%;
+  grid-template-columns: repeat(2, 1fr);
+}
+.native-mode-tabs button,
+.mode-tabs button {
+  padding-inline: 15px;
+  min-height: 36px;
+}
+.metrics-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: var(--gap);
+}
+.metric {
+  display: grid;
+  gap: 16px;
+}
+.metric__value,
+.metric__label,
+.metric__detail,
+.expense-total-card small,
+.catalog-list small,
+.family-settings small,
+.platform-settings small,
+.stocktake-row__item > div > span,
+.checkbox-card small,
+.sale-history-card small,
+.event-list small,
+.native-list small,
+.activity-table small,
+.expense-history small,
+.projection-list small,
+.inventory-event__main span,
+.inventory-event__amount span,
+.sales-table td > span:not([class]) {
+  display: block;
+}
+.metric__label,
+.metric__detail,
+.settings-item__name > span,
+.stocktake-row__item > div > span,
+.stocktake-row__count > span,
+.inventory-event__main span,
+.inventory-event__amount span,
+.sales-table td > span:not([class]) {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.metric__value {
+  margin: 5px 0;
+  font-size: 1.47rem;
+  letter-spacing: -0.038em;
+}
+.metric--green .metric__icon,
+.farm-item-icon,
+.event-direction.is-in,
+.activity-table > div > span {
+  color: var(--green);
+}
+.metric--gold .metric__icon,
+.item-icon--gold {
+  color: var(--amber);
+}
+.gem-orb,
+.game-orb--mr,
+.expense-workspace--mr,
+.metric--purple .metric__icon {
+  color: var(--violet);
+}
+.event-direction.is-out,
+.expense-workspace--shared {
+  color: var(--amber);
+}
+.gem-balance-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 27px;
+  background: linear-gradient(115deg, var(--surface), color-mix(in srgb, var(--violet) 14%, var(--surface)));
+}
+.gem-balance-card strong {
+  display: block;
+  font-size: 2rem;
+  letter-spacing: -0.05em;
+}
+.gem-balance-card__sparkle {
+  margin-left: auto;
+  color: var(--violet);
+}
+.gem-orb {
+  width: 54px;
+  height: 54px;
+  border-radius: 20px;
+}
+.suggestion-link {
+  color: var(--accent);
+  font-size: 0.86rem;
+  text-align: left;
+}
+.stocktake-intro {
+  flex-wrap: wrap;
+}
+.stocktake-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1.7fr) minmax(120px, 1fr) minmax(120px, 0.8fr) minmax(100px, 0.6fr);
+  gap: 15px;
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 98px;
+}
+.stocktake-row__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.93rem;
+  min-width: 0;
+}
+.stocktake-row__item > div:last-child {
+  min-width: 0;
+}
+.farm-item-badge {
+  display: inline-flex;
+  margin-left: 5px;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.72rem;
+  color: var(--green);
+}
+.stocktake-row__difference,
+.stocktake-row__count,
+.stocktake-row__tracked {
+  display: grid;
+  gap: 5px;
+  align-content: center;
+  justify-items: start;
+  min-width: 0;
+}
+.stocktake-row__difference {
+  justify-items: end;
+  text-align: right;
+}
+.stocktake-row:has(.is-positive, .is-negative) {
+  background: linear-gradient(90deg, transparent, var(--soft), transparent);
+}
+.sticky-action-bar {
+  position: sticky;
+  bottom: 16px;
+  z-index: 3;
+  background: color-mix(in srgb, var(--surface) 93%, transparent);
+  padding: 12px 15px 12px 22px;
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--panel-shadow);
+  backdrop-filter: blur(22px);
+  border-radius: 24px;
+}
+.sticky-action-bar > span {
+  font-size: 0.9rem;
+}
+.set-pass-grid > div:last-child {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+}
+.set-pass-grid article {
+  padding: 16px;
+  display: grid;
+  gap: 9px;
+  background: var(--subtle);
+  border-radius: 16px;
+}
+.set-pass-grid article > span,
+.set-pass-grid article > div {
+  display: flex;
+  gap: 6px;
+  font-size: 0.9rem;
+  align-items: center;
+}
+.set-pass-grid article > div {
+  justify-content: space-between;
+  font-size: 0.83rem;
+}
+.set-pass-grid article > strong {
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+}
+.set-pass-grid article svg {
+  color: var(--violet);
+}
+.expense-total-card h2 {
+  font-size: 1.83rem;
+  margin: 6px 0;
+}
+.currency-strip__item {
+  padding: 14px;
+  background: var(--subtle);
+  border-radius: 15px;
+  display: grid;
+  gap: 7px;
+}
+.currency-strip__item > span,
+.sale-history-card__money span {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.currency-strip__item strong {
+  font-size: 1.03rem;
+  letter-spacing: -0.03em;
+}
+.expense-filters,
+.history-filter-card {
+  align-items: end;
+}
+.expense-search {
+  grid-column: 1/-1;
+}
+.history-filter-card {
+  grid-template-columns: 22px repeat(3, minmax(0, 1fr));
+}
+.history-filter-card > svg {
+  align-self: center;
+  color: var(--muted);
+}
+.history-filter-card .mode-tabs {
+  width: 100%;
+}
+.history-filter-card .mode-tabs button {
+  padding-inline: 6px;
+}
+.expense-history article,
+.native-list article,
+.inventory-event,
+.event-list__row,
+.projection-list > div,
+.activity-table > div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.91rem;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 84px;
+}
+.native-list article:first-child {
+  border-top: 0;
+}
+.native-list article > div:nth-child(2),
+.expense-history__identity,
+.inventory-event__main,
+.event-list__row > div:first-of-type,
+.projection-list > div > div,
+.activity-table > div > div {
+  flex: 1;
+  min-width: 0;
+}
+.native-list article > div:last-child,
+.expense-history__amount,
+.inventory-event__amount,
+.event-list__row > div:last-child,
+.projection-list b,
+.activity-table b {
+  text-align: right;
+  max-width: 38%;
+}
+.native-list article > div > span,
+.expense-history__identity > span,
+.expense-history__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 3px;
+}
+.expense-history__actions {
+  flex-wrap: nowrap;
+}
+.expense-history__actions button {
+  padding: 9px;
+  background: var(--subtle);
+  color: var(--muted);
+  border-radius: 50%;
+}
+.expense-history__actions button:last-child {
+  color: var(--red);
+}
+.expense-history .is-voided {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.filters-card__top .search-input,
+.history-summary .currency-strip {
+  flex: 1;
+}
+.history-summary {
+  flex-wrap: wrap;
+}
+.history-summary .currency-strip {
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  min-width: min(240px, 100%);
+}
+.sales-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.86rem;
+}
+.sales-table th,
+.sales-table td {
+  padding: 15px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+.sales-table td:not(:nth-child(3)) {
+  white-space: nowrap;
+}
+.sales-table th {
+  color: var(--muted);
+  font-size: 0.79rem;
+  font-weight: 550;
+}
+.sales-table tr {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 80px;
+}
+.bundle-tags,
+.sale-history-card__bundle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.bundle-tags > span,
+.sale-history-card__bundle > span,
+.inventory-event__type {
+  padding: 5px 9px;
+  background: var(--subtle);
+  border-radius: 10px;
+  font-size: 0.77rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.table-note {
+  display: block;
+  overflow-wrap: anywhere;
+  max-width: 390px;
+  margin-top: 5px;
+  white-space: pre-line;
+}
+.platform-chip {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  margin-right: 6px;
+}
+.catalog-list,
+.family-settings {
+  grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+}
+.catalog-list > article,
+.family-settings > article {
+  border: 1px solid var(--line-strong);
+  padding: 18px;
+  border-radius: 18px;
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 330px;
+}
+.catalog-list article header > div,
+.family-settings article header > div,
+.platform-settings > div > div {
+  flex: 1;
+}
+.catalog-list article footer,
+.family-settings article footer {
+  align-self: end;
+}
+.switch-row {
+  position: relative;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.switch-row input {
+  appearance: none;
+  position: relative;
+  height: 24px;
+  width: 40px;
+  flex: none;
+  border-radius: 20px;
+  background: var(--line-strong);
+  margin: 0;
+}
+.switch-row input:checked {
+  background: #169556;
+}
+.switch-row input::before {
+  content: '';
+  position: absolute;
+  inset: 3px auto auto 3px;
+  width: 18px;
+  height: 18px;
+  box-shadow: 0 1px 4px #0002;
+  border-radius: 50%;
+  background: white;
+  transition: transform 0.15s;
+}
+.switch-row input:checked::before {
+  transform: translateX(16px);
+}
+.switch-row i {
+  display: none;
+}
+.settings-item {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1.7fr) 1fr minmax(128px, 0.72fr) 92px;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 250px;
+}
+.settings-item__name,
+.settings-item__toggles,
+.settings-item__action {
+  display: grid;
+  gap: 10px;
+}
+.settings-item__action {
+  justify-items: center;
+}
+.settings-item__values {
+  gap: 8px;
+}
+.platform-settings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 0 32px;
+}
+.platform-settings > div {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  gap: 8px;
+}
+.platform-settings label {
+  width: 116px;
+}
+.platform-settings label span {
+  padding: 0 9px;
+}
+@media (max-width: 1170px) {
+  .sale-layout,
+  .operations-layout,
+  .expense-overview {
+    grid-template-columns: minmax(0, 1.7fr) minmax(254px, 1fr);
+  }
+  .sales-table-wrap {
+    display: none;
+  }
+  .sales-cards {
+    display: grid;
+  }
+  .sale-history-card {
+    display: grid;
+    gap: 13px;
+    min-width: 0;
+    border-top: 1px solid var(--line);
+    padding: 17px 0;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 170px;
+  }
+  .sale-history-card__money {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .sale-history-card__money strong {
+    display: block;
+    color: var(--ink);
+    margin-top: 5px;
+    font-size: 0.93rem;
+  }
+  .settings-item {
+    grid-template-columns: 1.3fr 1fr minmax(120px, 0.85fr) 75px;
+  }
+  .settings-item .item-icon {
+    display: none;
+  }
+  .settings-item__values {
+    grid-template-columns: 1fr;
+  }
+  .purchase-layout,
+  .gems-layout,
+  .farming-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .stocktake-row {
+    gap: 10px;
+    grid-template-columns: minmax(0, 1.5fr) minmax(92px, 0.8fr) minmax(104px, 0.6fr) minmax(80px, 0.55fr);
+  }
+  .history-filter-card {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .history-filter-card > svg {
+    display: none;
+  }
+}
+@media (max-width: 1010px) {
+  .sale-layout,
+  .operations-layout,
+  .expense-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .sale-summary,
+  .operations-layout__details,
+  .expense-total-card {
+    position: static;
+  }
+  .add-line-mobile {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    color: var(--accent);
+    font-size: 0.89rem;
+    margin-top: 15px;
+  }
+}
+@media (max-width: 900px) {
+  .sticky-action-bar {
+    bottom: calc(90px + env(safe-area-inset-bottom));
+    gap: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .settings-item {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .settings-item__action {
+    align-self: end;
+    justify-items: end;
+  }
+  .stocktake-row {
+    grid-template-columns: 1fr 1fr minmax(80px, 0.72fr);
+    gap: 11px;
+    contain-intrinsic-size: auto 160px;
+  }
+  .stocktake-row__item {
+    grid-column: 1/-1;
+  }
+  .history-filter-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .history-filter-card > :last-child {
+    grid-column: 1/-1;
+  }
+  .history-filter-card .mode-tabs {
+    max-width: 100%;
+  }
+  .inventory-event,
+  .expense-history article,
+  .native-list article {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .stocktake-intro__icon {
+    display: none;
+  }
+  .stocktake-row__count input {
+    font-variant-numeric: tabular-nums;
+  }
+  .stocktake-intro .button {
+    margin-right: auto;
+  }
+  .inventory-event__type {
+    display: none;
+  }
+  .expense-history__actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .expense-history__amount,
+  .native-list article > div:last-child {
+    max-width: 38%;
+  }
+  .bundle-row {
+    gap: 9px;
+    grid-template-columns: 16px minmax(0, 1fr) 85px 26px;
+  }
+  .stocktake-row .item-icon {
+    height: 34px;
+    width: 34px;
+  }
+  .currency-strip {
+    gap: 9px;
+  }
+  .sticky-action-bar {
+    padding: 9px 12px;
+  }
+  .sticky-action-bar .button {
+    white-space: nowrap;
+    font-size: 0.8rem;
+    padding: 8px 12px;
+  }
+  .sticky-action-bar > span {
+    font-size: 0.78rem;
+  }
+  .expense-filters,
+  .filters-grid,
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .metrics-grid .metric {
+    padding: 14px;
+  }
+  .stocktake-row small,
+  .stocktake-row__count > span {
+    font-size: 0.75rem;
+  }
+  .mode-tabs {
+    max-width: 100%;
+    width: 100%;
+  }
+  .mode-tabs button {
+    padding-inline: 6px;
+  }
+  .history-summary > .currency-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .overview-page .surface {
+    padding: 17px;
+  }
+}
+@media (max-width: 535px) {
+  .form-grid,
+  .expense-form,
+  .catalog-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bundle-row {
+    grid-template-columns: minmax(0, 1fr) 28px;
+    gap: 10px;
+  }
+  .bundle-row__number {
+    display: none;
+  }
+  .bundle-row label:nth-child(2) {
+    grid-row: 1;
+    grid-column: 1;
+  }
+  .bundle-row label:nth-child(3) {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .bundle-row__stock {
+    grid-area: 3/1/4/-1;
+  }
+  .bundle-row .remove-line {
+    grid-column: 2;
+  }
+  .stocktake-row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  }
+  .stocktake-row__count {
+    grid-area: 2/1/3/2;
+  }
+  .stocktake-row__tracked {
+    grid-area: 1/2/2/3;
+    justify-items: end;
+  }
+  .stocktake-row__tracked small {
+    display: none;
+  }
+  .stocktake-row__item {
+    grid-column: 1;
+    gap: 8px;
+  }
+  .stocktake-row .item-icon {
+    display: none;
+  }
+  .platform-settings label {
+    width: 92px;
+  }
+  .platform-settings .platform-chip {
+    display: none;
+  }
+  .section-heading > .search-input {
+    flex: 1 1 100%;
+  }
+  .sale-history-card > header {
+    flex-wrap: wrap;
+  }
+  .native-list article > span,
+  .inventory-event__icon,
+  .expense-workspace,
+  .projection-list .farm-item-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+  }
+  .native-list article > div > span,
+  .expense-history__identity > span {
+    gap: 6px;
+  }
+}
+.money-input span,
+.input-with-suffix span,
+.platform-settings label span {
+  white-space: nowrap;
+  flex: none;
+  max-width: 45%;
+  padding-right: 5px;
+}
+.history-summary > div:first-child > span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+}
+.history-summary > div:first-child > strong {
+  font-size: 1.2rem;
+}
+.stock-review {
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid var(--amber, #bd862a);
+}
+.stock-review h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 17px;
+}
+.stock-review h2 svg {
+  flex: none;
+  color: var(--amber, #bd862a);
+}
+.stock-review p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 4px 0 0;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.stock-review-row {
+  margin-top: 14px;
+  padding-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+}
+.stock-review-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.stock-review-row > div:last-child {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.stock-review-row button {
+  max-width: 100%;
+  white-space: normal;
+}

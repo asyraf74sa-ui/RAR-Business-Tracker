@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="18" fill="#d36b42"/>
-  <path d="M19 47V17h15.2c7 0 11.4 3.8 11.4 9.6 0 4.3-2.2 7.3-6 8.7L47 47h-8.4l-6.3-10.4H27V47h-8Zm8-17h6.2c2.9 0 4.5-1.3 4.5-3.6 0-2.2-1.6-3.4-4.5-3.4H27v7Z" fill="#fff8ef"/>
-</svg>
+<defs>
+<linearGradient id="a" x2="0.8" y2="1"><stop stop-color="#292d3e"/><stop offset="1" stop-color="#080a14"/></linearGradient>
+<linearGradient id="b" x2="1" y2="0.3"><stop stop-color="#4b8dff"/><stop offset=".49" stop-color="#66e6fc"/><stop offset="1" stop-color="#9a77ff"/></linearGradient>
+<linearGradient id="c" x2=".8" y2="1"><stop stop-color="#fbfdff"/><stop offset="1" stop-color="#b7c3ed"/></linearGradient>
+</defs>
+<rect width="64" height="64" rx="17" fill="url(#a)"/>
+<g transform="translate(7 10)">
+<path d="M3 13Q3 9 8 8L36 1Q41 0 42 5L43 12 3 23Z" fill="#b392ff"/>
+<path d="M3 20Q3 16 8 15L41 8Q46 7 46 12L46 22 3 28Z" fill="url(#b)"/>
+<rect x="3" y="19" width="44" height="24" rx="5" fill="url(#c)"/>
+<path d="M4 24Q4 20 9 20H42Q46 20 46 24V26H4Z" fill="#eff8ff"/>
+<circle cx="38" cy="31" r="2.5" fill="#1b2438"/>
+</g></svg>
